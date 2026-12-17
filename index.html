@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formulario Seguro UI — Demo</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="contenedor">
+    <section class="tarjeta" aria-labelledby="titulo-form">
+      <p class="etiqueta-demo">Demo UI + Seguridad</p>
+      <h1 id="titulo-form">Consulta de Proyecto</h1>
+      <p class="subtitulo">
+        Ejemplo de formulario accesible y responsivo con validación preventiva en frontend.
+      </p>
+
+      <form id="form-consulta" novalidate>
+        <div class="campo">
+          <label for="nombre">Nombre y apellido</label>
+          <input
+            id="nombre"
+            name="nombre"
+            type="text"
+            maxlength="80"
+            autocomplete="name"
+            required
+          />
+          <small class="error" id="error-nombre" role="alert"></small>
+        </div>
+
+        <div class="campo">
+          <label for="email">Correo electrónico</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            maxlength="120"
+            autocomplete="email"
+            required
+          />
+          <small class="error" id="error-email" role="alert"></small>
+        </div>
+
+        <div class="campo">
+          <label for="mensaje">Mensaje (máx. 500 caracteres)</label>
+          <textarea
+            id="mensaje"
+            name="mensaje"
+            rows="4"
+            maxlength="500"
+            required
+          ></textarea>
+          <small class="error" id="error-mensaje" role="alert"></small>
+        </div>
+
+        <button type="submit" class="btn-enviar">Validar y simular envío</button>
+        <p class="estado" id="estado-envio" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
