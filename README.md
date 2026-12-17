@@ -1,5 +1,6 @@
 # Formulario Seguro UI — Diseño, Frontend y Seguridad
 🔗 **Demo:** [https://malecampana.github.io/formulario-seguro-ui/](https://malecampana.github.io/formulario-seguro-ui/)
+
 Proyecto (`@malecampana`) que integra **diseño de interfaz**, **desarrollo frontend** y **buenas prácticas de seguridad** en un componente cotidiano: un formulario de contacto con validación clara, accesibilidad y manejo cuidadoso de entradas.
 
 > **Aviso de demostración:** Este proyecto utiliza datos de ejemplo y simula el envío en el navegador con fines demostrativos. En una aplicación real, la validación en frontend siempre debe complementarse con validación, autenticación/protección anti-abuso y sanitización del lado del servidor.
